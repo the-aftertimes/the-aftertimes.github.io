@@ -1318,5 +1318,16 @@
     "place_kind": "exoplanet",
     "engine": "scale",
     "technique": "commit_past_reason"
+  },
+  {
+    "run_date": "2026-11-30",
+    "year": 3220,
+    "era_bucket": 23,
+    "domain": "love and marriage",
+    "headline": "Town Marries Streetlights; Real Couple Brings Casserole",
+    "style": "feature",
+    "place_kind": "marsform",
+    "engine": "sentiment",
+    "technique": "sincere_futility"
   }
 ]

@@ -1,0 +1,212 @@
+{
+  "run_date": "2026-11-30",
+  "run_time": "2026-11-29T18:01:09.909020+00:00",
+  "dispatch": {
+    "headline": "Town Marries Streetlights; Real Couple Brings Casserole",
+    "body": "Venus Landing marked the silver anniversary of its two streetlights on Saturday, and the real silver couple on Fourth Ring came along with a casserole. Nobody mentioned them.\n\nThe lights stand at the end of Cistern Walk, the only lamps the town has ever put up. A planning crew installed them as a pair in 3195. Within a year, residents were leaving them gifts. By the third, a registrar who had run out of other work was recording them as joined.\n\nThis year's ceremony ran two hours. The ring-choir sang, and a child in a sulphur-cloth sash read out the lights' shared record: 9,125 nights lit, four bulbs lost, no quarrels. The town's gift was a new pair of glow-tubes, set in silver-coloured resin.\n\nBaptiste Farahani and Thuy Ndlovu sat in the fifth row. They married on Fourth Ring in 3195, the same month, and have since had a daughter, two moves and a roof leak.\n\n\"No quarrels in twenty-five years,\" Ndlovu said, after the record was read. \"That's the only part I'd check. Nobody's ever tested them with a shared wardrobe.\"\n\nFarahani said the choir was good and the lights looked well.\n\nAbout forty people ate the casserole, and none asked what the occasion was. The Farahani-Ndlovus walked home along Cistern Walk after dark. One lamp was flickering, and the other was keeping very quiet about it.",
+    "scene": "A woman in a pale sulphur-cloth coat holds a covered casserole dish on her lap in the fifth row of a crowded outdoor ceremony, a man beside her, while in front of them two tall streetlamps stand wrapped in silver ribbons and bunting.",
+    "dateline": {
+      "place": "Venus Landing",
+      "year": 3220,
+      "month": 10,
+      "day": 28,
+      "years_from_now": 1194
+    },
+    "domain": "civic ceremony",
+    "glossary": [],
+    "premise": "Venus Landing, 3220: Residents mark the 25th anniversary of the city's only pair of streetlights, a married couple in the eyes of the town, with a silver ceremony, while the actual silver-anniversary couple on Fourth Ring sit through it unacknowledged and bring a casserole.",
+    "brief": null,
+    "image": "assets/img/2026-11-30.jpg"
+  },
+  "meta": {
+    "run_time": "2026-11-29T18:01:09.909020+00:00",
+    "timezone": "Australia/Sydney",
+    "tagline": "Dispatches from the future.",
+    "site_name": "The Aftertimes",
+    "base_url": "https://aftertimes.charlietrenorden.com",
+    "signup_form_url": "",
+    "edition": 126,
+    "locator_deep_max": 4000
+  },
+  "quality": {
+    "n_drafts": 4,
+    "write_failures": 0,
+    "scores": [
+      0.92,
+      0.76,
+      0.92,
+      0.67
+    ],
+    "violations": [
+      [
+        {
+          "rule": "length",
+          "detail": "217 words, wanted 170-215",
+          "severity": "minor"
+        }
+      ],
+      [
+        {
+          "rule": "headline_length",
+          "detail": "headline is 8 words, wanted 7 or fewer",
+          "severity": "minor"
+        },
+        {
+          "rule": "rhythm_mean",
+          "detail": "mean sentence is 10.0 words, wanted 11-20",
+          "severity": "minor"
+        },
+        {
+          "rule": "length",
+          "detail": "221 words, wanted 170-215",
+          "severity": "minor"
+        }
+      ],
+      [
+        {
+          "rule": "length",
+          "detail": "221 words, wanted 170-215",
+          "severity": "minor"
+        }
+      ],
+      [
+        {
+          "rule": "rhythm_longest",
+          "detail": "longest sentence is 37 words, maximum 35",
+          "severity": "major"
+        },
+        {
+          "rule": "length",
+          "detail": "228 words, wanted 170-215",
+          "severity": "minor"
+        }
+      ]
+    ],
+    "drafts": [
+      {
+        "headline": "Neighbours Throw Couple Divorce Anniversary Party",
+        "body": "Neighbours in Saltmere Cradle held a full anniversary celebration on Friday for the first couple in the city to divorce, and the couple attended both days of it. Gaukhar Castellanos and Kofi Reyes-Ortega separated in spring. Nobody in the city's forty-one years had seen a marriage end, so the street committee filed it beside weddings and births.\n\nThe committee spent nine weeks on the work. It grew a sugar-moss cake four tiers high, strung light-vines the length of Row Six, and trained the children's choir in a song of congratulation. Castellanos said the choir was good. She also said the song was about a long road ahead together.\n\nReyes-Ortega was seated at the head table beside her, as custom requires. A neighbour then read out the date of the divorce, to applause. Another gave the pair a matched set of glass kettles, engraved with the number one.\n\n\"They were so pleased,\" Reyes-Ortega said. \"You cannot stand up in front of that and say it was a sad thing. We tried at the cake.\"\n\nThe committee has since asked how many more they should expect. Castellanos has told it that there will be no second one for her. The committee has taken this as a plan to keep the date yearly, and has begun on next year's cake.",
+        "premise": "Venus Landing, 3220: The first couple to divorce in the new city are given a full anniversary celebration by neighbours who, having never seen an ending before, assumed it was another milestone like a wedding or a birth.",
+        "score": 0.92,
+        "rejected": false
+      },
+      {
+        "headline": "Town Weds Its Streetlights; Real Couple Brings Casserole",
+        "body": "Venus Landing marked the silver anniversary of its two streetlights on Saturday, and the real silver couple on Fourth Ring attended with a casserole. Nobody mentioned them.\n\nThe lights stand at the end of Cistern Walk, the only lamps the town has ever put up. A planning crew installed them as a pair in 3195. Within a year, residents were leaving them gifts. By the third, a registrar who had run out of other work was recording them as joined.\n\nThis year's ceremony ran two hours. The ring-choir sang. A child in a sulphur-cloth sash read out the lights' shared record: 9,125 nights lit, four bulbs lost, no quarrels. The town's gift was a new pair of glow-tubes, set in silver-coloured resin.\n\nBaptiste Farahani and Thuy Ndlovu sat in the fifth row. They married on Fourth Ring in 3195, the same month. They have had a daughter, two moves and a roof leak.\n\n\"We came because it was a day out,\" Ndlovu said. \"The casserole was for the table. It went on the table.\"\n\nFarahani said the choir was good. He said the lights looked well.\n\nThe casserole was eaten by about forty people, none of whom asked what the occasion was. The Farahani-Ndlovus walked home along Cistern Walk after dark. One lamp was flickering. They did not remark on it.",
+        "premise": "Venus Landing, 3220: Residents mark the 25th anniversary of the city's only pair of streetlights, a married couple in the eyes of the town, with a silver ceremony, while the actual silver-anniversary couple on Fourth Ring sit through it unacknowledged and bring a casserole.",
+        "score": 0.76,
+        "rejected": false
+      },
+      {
+        "headline": "Bride Halts Wedding Over Unfinished Soil",
+        "body": "A bride stopped her own wedding for four hours on Saturday until surveyors confirmed that the ground under the altar had been terraformed to the standard of the Ridge's third planting.\n\nYusra Szabo, 41, stood at the edge of the ceremony lawn with her veil pinned back and watched a crew of six drive probes into the turf. Guests waited in the shade of the windbreak. The groom waited beside the officiant.\n\n\"It looks like soil,\" Szabo said. \"So does the east field, and nothing has grown in the east field since the settlement was founded.\"\n\nThe surveyors found the altar stood on a pocket of raw regolith under a hand's depth of imported loam. They spent two hours lifting the platform, then dug it out, replaced it with cured ground from the nursery terraces, and tamped it flat. Szabo walked the new patch twice. She asked for a worm count. There were nine.\n\nThe ceremony resumed. The officiant, reading from the register, noted that the groom, Emeka Tamatea, was her third cousin and had been grown from the same cell line as her second husband.\n\nSzabo shrugged. \"Fine,\" she said. \"Is the ground set?\"\n\nIt was. The couple were married at 6.10 pm. The lawn, which is not on the Ridge's list of finished land, was left as it was.",
+        "premise": "Olympus Ridge, Mars, 3220: A bride refuses to let the wedding proceed until the surveyors confirm the altar stands on soil that has been properly terraformed, then shrugs when the officiant mentions the groom is her third cousin and also a clone of her second husband.",
+        "score": 0.92,
+        "rejected": false
+      },
+      {
+        "headline": "Mothers Seat Guests; Bride Remains Attached",
+        "body": "Luana Obradovic was married on Saturday to a man she has been fused to at the hip since the ceiling of the Marrow Street Hall came down in March, in front of 400 guests seated by side.\n\nThe seating plan took eleven weeks. Obradovic's mother and the groom's mother have not spoken in thirty years, and each was given a printed list of the other's supporters to check. Neither has said what the quarrel was. A seating steward, Lior Delacroix, said the original cause is no longer on record, only the two sides.\n\nThe couple's table sat on the centre line, between the camps. It was moved four times. Each move needed both mothers to sign, and each signed in a different room.\n\nThe fusion was not discussed. The hall's own repair crew, still on site, was seated at the back and served the same course as everyone else. The groom's mother spoke in her toast of \"the day they came together.\" The bride's mother did not use the word \"together\" at any point.\n\nDelacroix said the plan held until the dessert, when a guest from the groom's side needed to pass the bride's end of the room. He walked round the long way, behind the couple, who turned as one to let him by.\n\nThe mothers left through separate doors. The couple left through the wider one.",
+        "premise": "Venus Landing, 3220: At a wedding where the couple's two mothers have not spoken in thirty years, all 400 guests are invited to take sides in the seating plan, and the one thing everyone agrees to ignore is that the bride has been fused to the groom by a ceiling collapse.",
+        "score": 0.67,
+        "rejected": false
+      }
+    ],
+    "all_rejected": false,
+    "judge_reason": "The headline's twist on the real couple and the deadpan casserole line give it a clear satirical target (institutions lavishing attention on objects while ignoring people), and the flickering-lamp kicker lands, though the opening sentence already states most of the joke.",
+    "judge_pick": 1,
+    "judge_score": 7.0,
+    "contest_variants": [
+      "champion",
+      "champion",
+      "challenger",
+      "challenger"
+    ],
+    "panel": {
+      "voted": [
+        "morris",
+        "iannucci",
+        "handey"
+      ],
+      "points": [
+        4.0,
+        5.0,
+        5.0,
+        4.0
+      ],
+      "rankings": [
+        [
+          1,
+          0,
+          2,
+          3
+        ],
+        [
+          2,
+          0,
+          3,
+          1
+        ],
+        [
+          3,
+          1,
+          2,
+          0
+        ]
+      ]
+    },
+    "chosen_index": 1,
+    "revision_accepted": true,
+    "score_before": 0.76,
+    "score_after": 0.84,
+    "critique": "Headline is one word over and the body is slightly long with choppy sentences. The joke is soft: no quote is actually funny, and the last line restates the opening instead of turning it.",
+    "prose": {
+      "words": 228,
+      "sentences": 18,
+      "mean_sentence": 12.7,
+      "longest": 25,
+      "short_sentences": 3,
+      "machine_phrases": [],
+      "rare_words": 4,
+      "rare_rate": 1.8
+    },
+    "picture": {
+      "variants": [
+        "champion",
+        "challenger"
+      ],
+      "mush": [
+        35.4,
+        23.6
+      ],
+      "pick": 1,
+      "decided_by": "judge",
+      "reason": "Image 1 has no man beside the woman, its ribbons look like plain white streamers rather than silver ribbons and bunting, and its garbled lettering on the lamp post is the same kind of fault as the other image's.",
+      "winner_faults": "It has garbled lettering on the box at the bottom (\"ERC\" and \"PIOTE\"), the woman sits in the front rows rather than the fifth, and figures are cut off at the left edge."
+    },
+    "tune": {
+      "variant": null,
+      "result": null,
+      "challenger_record": {
+        "2026-10-10": "loss",
+        "2026-10-15": "loss",
+        "2026-10-25": "win",
+        "2026-10-26": "win",
+        "2026-10-31": "loss",
+        "2026-11-05": "win",
+        "2026-11-22": "win",
+        "2026-11-26": "win",
+        "2026-11-28": "loss"
+      }
+    },
+    "draw_tune": {
+      "result": "win",
+      "challenger_record": {
+        "2026-11-27": "win",
+        "2026-11-28": "win",
+        "2026-11-29": "loss",
+        "2026-11-30": "win"
+      }
+    }
+  }
+}
