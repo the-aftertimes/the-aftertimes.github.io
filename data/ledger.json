@@ -1329,5 +1329,16 @@
     "place_kind": "marsform",
     "engine": "sentiment",
     "technique": "sincere_futility"
+  },
+  {
+    "run_date": "2026-12-01",
+    "year": 4969,
+    "era_bucket": 58,
+    "domain": "language and slang",
+    "headline": "Station Has Said 'It's Giving' Wrong Since Opening",
+    "style": "wire",
+    "place_kind": "orbital",
+    "engine": "logistics",
+    "technique": "headline_carries_it"
   }
 ]

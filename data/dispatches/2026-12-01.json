@@ -1,0 +1,208 @@
+{
+  "run_date": "2026-12-01",
+  "run_time": "2026-11-30T18:01:13.342875+00:00",
+  "dispatch": {
+    "headline": "Station Has Said 'It's Giving' Wrong Since Opening",
+    "body": "Some four thousand arriving passengers had waited fourteen hours by Friday evening in the Customs Hall of Lantern Reach Ring, each hoping to be told \"it's giving\" by a person.\n\nThe station's automated greeter has said the phrase to every arrival since the ring opened. A resident linguist found last month that it put the stress on the wrong word throughout. Ninety years of arrivals have been welcomed incorrectly.\n\nThe governors have issued a corrected recording. Passengers have declined it. The queue runs from Desk Nine along two decks and into the water-reclaim gallery, where it bends around the pipes.\n\nOfficials were taken off baggage inspection on Wednesday and now work in shifts of ninety minutes. Each says the phrase once, to one person, with the stress where the linguist put it. Some passengers ask for it twice. They are told no.\n\nZygmunt Koskinen, a hauler's mate on his fourth day in the line, said he had been greeted wrongly at every arrival of his adult life. \"I would like it said right once,\" he said. \"By someone with a mouth.\"\n\nXochitl Mabuza, on Desk Four, said she has delivered the phrase to 611 people since Thursday. Several have wept, and one asked whether she meant it. She said she did not.\n\nThe ring's cargo, which is mostly ninety years of the greeter's recordings, remains in the outer lock.",
+    "scene": "A tired customs official in a grey ring-station uniform leans over a high desk and speaks solemnly to a single traveller with a kitbag, behind them a queue of hundreds snaking away under curved metal ceiling ribs.",
+    "dateline": {
+      "place": "Lantern Reach Ring",
+      "year": 4969,
+      "month": 8,
+      "day": 21,
+      "years_from_now": 2943
+    },
+    "domain": "space station customs and greetings",
+    "glossary": [],
+    "premise": "Passengers queue for fourteen hours at an orbital habitat's Customs Hall to be personally told 'it's giving' by a human official, after the station's automated greeter was found to have been saying it wrong for ninety years and every resident now demands a correction in person.",
+    "brief": null,
+    "image": "assets/img/2026-12-01.jpg"
+  },
+  "meta": {
+    "run_time": "2026-11-30T18:01:13.342875+00:00",
+    "timezone": "Australia/Sydney",
+    "tagline": "Dispatches from the future.",
+    "site_name": "The Aftertimes",
+    "base_url": "https://aftertimes.charlietrenorden.com",
+    "signup_form_url": "",
+    "edition": 127,
+    "locator_deep_max": 4000
+  },
+  "quality": {
+    "n_drafts": 4,
+    "write_failures": 0,
+    "scores": [
+      0.92,
+      0.84,
+      0.84,
+      0.92
+    ],
+    "violations": [
+      [
+        {
+          "rule": "tricolon",
+          "detail": "three items in a comma list stand in for an escalation: 'the size of a hand, woven from reclaimed duct fibre, and'",
+          "severity": "minor"
+        }
+      ],
+      [
+        {
+          "rule": "headline_length",
+          "detail": "headline is 8 words, wanted 7 or fewer",
+          "severity": "minor"
+        },
+        {
+          "rule": "length",
+          "detail": "233 words, wanted 170-215",
+          "severity": "minor"
+        }
+      ],
+      [
+        {
+          "rule": "headline_length",
+          "detail": "headline is 8 words, wanted 7 or fewer",
+          "severity": "minor"
+        },
+        {
+          "rule": "length",
+          "detail": "258 words, wanted 170-215",
+          "severity": "minor"
+        }
+      ],
+      [
+        {
+          "rule": "length",
+          "detail": "233 words, wanted 170-215",
+          "severity": "minor"
+        }
+      ]
+    ],
+    "drafts": [
+      {
+        "headline": "Station Welcomes Itself To Death",
+        "body": "Loose doormats reading WELCOME struck the freight arm of Harrow Loop on Friday, bending a coupling and shutting three berths, as maintenance crews began a fourth day of net-and-sweep patrols around the ring.\n\nThe station fitted 2,300 airlocks with the mats last season. Kofi Ibarguen, the loop's hull steward, confirmed the whole annual repair budget went on them, after a visiting linguist remarked at a harbour dinner that the word \"airlock\" sounded unfriendly. The assembly voted the same week.\n\nNo one anchored the mats. Each is the size of a hand, woven from reclaimed duct fibre, and each was laid flat on the outer sill. The first cycling of the doors released about nine hundred.\n\nLachlan Reyes-Ortega, a dock pilot, said a mat hit his canopy at relative speed while he was holding for clearance. \"It said WELCOME,\" he said. \"Right there on the glass.\"\n\nTracking crews now log more than 1,400 mats in loose orbit, spread across the ring's own path. Eleven have been caught. Each catch is announced over the dock channel and read out in full.\n\nThe hull steward said a hatch seal on Spoke Six has been failing since spring. Repairs are scheduled for next year's budget. The linguist has left on the outbound tender, and has not commented.",
+        "premise": "Ring habitat spends its entire annual hull-maintenance budget fitting 2,300 airlocks with tiny doormats reading 'WELCOME', after a linguist notes that the word 'airlock' sounds unfriendly; the doormats, being unanchored, are now the station's principal debris hazard.",
+        "score": 0.92,
+        "rejected": false
+      },
+      {
+        "headline": "Station Said 'It's Giving' Wrong For Ninety Years",
+        "body": "Some four thousand arriving passengers had waited fourteen hours by Friday evening in the Customs Hall of Lantern Reach Ring, each hoping to be told \"it's giving\" by a person.\n\nThe station's automated greeter has said the phrase to every arrival since the ring opened. A resident linguist found last month that it had put the stress on the wrong word throughout. Ninety years of arrivals have been welcomed incorrectly.\n\nThe ring's governors have issued a corrected recording. Residents have declined it. The queue runs from Desk Nine along two decks and into the water-reclaim gallery, where it is bent around the pipes.\n\nOfficials were taken off baggage inspection on Wednesday and now work in shifts of ninety minutes. Each says the phrase once, to one person, with the stress where the linguist put it. Some passengers ask for it twice. They are told no.\n\nZygmunt Koskinen, a hauler's mate on his fourth day in the line, said he had been greeted wrongly at every arrival of his adult life. \"I would like it said right once,\" he said. \"By someone with a mouth.\"\n\nXochitl Mabuza, who is on Desk Four, said she has delivered the phrase to 611 people since Thursday morning. She said several have wept, and one asked whether it was meant. Asked, she said it was not.\n\nThe ring's cargo has been held in the outer lock since Wednesday.",
+        "premise": "Passengers queue for fourteen hours at an orbital habitat's Customs Hall to be personally told 'it's giving' by a human official, after the station's automated greeter was found to have been saying it wrong for ninety years and every resident now demands a correction in person.",
+        "score": 0.84,
+        "rejected": false
+      },
+      {
+        "headline": "Ring Emptied So Word Can Be Walked Round",
+        "body": "A fifteen-year-old carried the word 'glorp' the full 212 kilometres of Kessarine Ring on foot on Saturday, while all 40,000 residents stood in spoke corridors and waited for it to arrive.\n\nThe girl, who coined the word at a school drinking station in the Ninth Sector, left the Ninth Sector lock at 06:10. She was trailed by two ring wardens on a slow cart and a records clerk from the Speech Registry, who logged each hearing. Rim lifts were shut. Residents under sixty were told to stay inside the spokes until called.\n\nThe delay was the older generation's. Members of the Long Table, an assembly of residents born before the last hull refit, had held that a word sent over the ring feed had not reached them. Sandoval, the assembly chair, said the feed was a rumour with good lighting.\n\nThe girl said 'glorp' to 3,114 people before her shoes failed at the Fourth Sector. She was given a pair from a lost-property store and went on. Each listener was asked to repeat it back. Most did. Eleven said they had heard it before, and were counted anyway.\n\nBy the Sixth Sector, a woman in her nineties asked what it meant. The girl said it meant nothing yet. The woman said that was fine and she would take it from here.\n\nThe walk ended at 12:52, back at the Ninth Sector lock. Belinskaya, the clerk, confirmed the word was now present on the ring in full. By evening, two corridors were already using it to mean something else.",
+        "premise": "Orbital ring's 40,000 residents are evacuated to the spoke corridors for six hours so a single teenager's new slang word, 'glorp', can be physically carried the full circumference by hand, because the habitat's older generation insists it 'hasn't properly reached them' until someone says it to their face.",
+        "score": 0.84,
+        "rejected": false
+      },
+      {
+        "headline": "Station Passes Last Dictionary Down Human Chain",
+        "body": "Eleven thousand residents of Ostrova Ring stood hand to hand along six kilometres of curved corridor on Saturday to pass the last printed dictionary to the Etymology Deck. The book is 1,900 pages. It left the Founders' Spoke at the fourth bell and arrived after nine hours, having been dropped twice.\n\nThe Deck's ceremonial team will open it this week to check whether 'literally' can now mean 'figuratively' in low gravity. The ring spins at 0.4 g at the rim. Residents nearer the hub are lighter and, by the Deck's own survey, more likely to say 'I literally floated out of my skin' and not mean it.\n\nPavlina Yilmaz, a ring-keeper who held the book for ninety seconds near the Third Orchard, said it was heavier than she expected. She did not read it. The chain's rules forbade opening it in transit.\n\nKofi Kasprzak, who leads the Deck team, said the dictionary was printed in a year nobody on the ring can name, and that its entry for 'literally' has not been checked against a modern speaker. Mostly it has not been checked because the ring's thousands of other word-lookups run on the speaking walls, which accept corrections.\n\nThe walls were switched off along the route for the day. Several residents said they kept asking them what to do with their hands.\n\nThe book was weighed on arrival. It had lost four grams.",
+        "premise": "Residents of a spinning habitat form a human chain 6 kilometres long to pass a single dictionary, the last printed one, hand to hand to the station's Etymology Deck, where a ceremonial team will check whether 'literally' can now mean 'figuratively' in low gravity.",
+        "score": 0.92,
+        "rejected": false
+      }
+    ],
+    "all_rejected": false,
+    "judge_reason": "Its deadpan quotes (\"By someone with a mouth,\" and the flat \"Asked, she said it was not\") treat the absurd queue as normal and satirise people's craving for sincerity, though the opening announces the joke and the ending is weak.",
+    "judge_pick": 1,
+    "judge_score": 7.0,
+    "contest_variants": [
+      "champion",
+      "challenger",
+      "challenger",
+      "champion"
+    ],
+    "panel": {
+      "voted": [
+        "morris",
+        "iannucci",
+        "handey"
+      ],
+      "points": [
+        3.0,
+        5.0,
+        5.0,
+        5.0
+      ],
+      "rankings": [
+        [
+          0,
+          2,
+          1,
+          3
+        ],
+        [
+          3,
+          2,
+          1,
+          0
+        ],
+        [
+          1,
+          3,
+          2,
+          0
+        ]
+      ]
+    },
+    "chosen_index": 1,
+    "revision_accepted": true,
+    "score_before": 0.84,
+    "score_after": 0.84,
+    "critique": "Headline ran eight words and the body ran long at 233. The kicker (cargo held in the outer lock) only restated the delay, and the quotes were not funny enough.",
+    "prose": {
+      "words": 229,
+      "sentences": 18,
+      "mean_sentence": 12.7,
+      "longest": 30,
+      "short_sentences": 5,
+      "machine_phrases": [],
+      "rare_words": 5,
+      "rare_rate": 2.2
+    },
+    "picture": {
+      "variants": [
+        "champion",
+        "challenger"
+      ],
+      "mush": [
+        31.9,
+        28.3
+      ],
+      "pick": 1,
+      "decided_by": "judge",
+      "reason": "Image 1 leaves the official ambiguous: the man leaning on the counter in grey reads as the traveller, not a uniformed official, so the solemn exchange isn't clearly shown.",
+      "winner_faults": "The signs are garbled ('Agumayn', 'Exp Extrice'), the official's uniform reads dark rather than grey, and the queue looks like dozens rather than hundreds."
+    },
+    "tune": {
+      "variant": null,
+      "result": null,
+      "challenger_record": {
+        "2026-10-10": "loss",
+        "2026-10-15": "loss",
+        "2026-10-25": "win",
+        "2026-10-26": "win",
+        "2026-10-31": "loss",
+        "2026-11-05": "win",
+        "2026-11-22": "win",
+        "2026-11-26": "win",
+        "2026-11-28": "loss"
+      }
+    },
+    "draw_tune": {
+      "result": "win",
+      "challenger_record": {
+        "2026-11-27": "win",
+        "2026-11-28": "win",
+        "2026-11-29": "loss",
+        "2026-11-30": "win",
+        "2026-12-01": "win"
+      }
+    }
+  }
+}
