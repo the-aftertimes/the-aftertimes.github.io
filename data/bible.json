@@ -479,6 +479,12 @@
       "gloss": "walking machines built to carry loads over rough ground",
       "kind": "term",
       "first_seen": "2026-11-29"
+    },
+    {
+      "term": "Works Roll",
+      "gloss": "the Hollow's register of everyone, and now everything, employed in its service",
+      "kind": "term",
+      "first_seen": "2026-12-02"
     }
   ]
 }

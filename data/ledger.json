@@ -1340,5 +1340,16 @@
     "place_kind": "orbital",
     "engine": "logistics",
     "technique": "headline_carries_it"
+  },
+  {
+    "run_date": "2026-12-02",
+    "year": 2555,
+    "era_bucket": 10,
+    "domain": "food",
+    "headline": "Mine Vat Retired With Full Honours",
+    "style": "investigation",
+    "place_kind": "asteroid",
+    "engine": "category",
+    "technique": "stated_rule_reductio"
   }
 ]
