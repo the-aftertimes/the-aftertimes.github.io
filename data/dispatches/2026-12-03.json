@@ -1,0 +1,213 @@
+{
+  "run_date": "2026-12-03",
+  "run_time": "2026-12-02T13:06:07.935650+00:00",
+  "dispatch": {
+    "headline": "Heaven Free For Week, Then Auto-Renews",
+    "body": "Kerstin Kalnins, a deacon at the Church of the Free Trial Week, spent Friday walking the lower pews of the Float congregation helping people set reminders on their wrist slates. The church announced last week that salvation is now free for seven days. After that it renews at the standard tithe rate.\n\nAsked why the faithful were nervous, Kalnins said the reminders were the whole difficulty. \"Forget to cancel on the sixth day and you are kept in eternal life for another year,\" she said. \"Eternal life is not refundable after the first week.\"\n\nShe was asked how many members had set a reminder. \"Four thousand one hundred,\" she said. \"The rest are on the old plan, which cannot be cancelled, so we leave them alone.\"\n\nThe old plan, she said, is ordinary salvation, which the church stopped selling in the spring. Most holders are over ninety.\n\nSome members have asked whether cancelling means they will die. Kalnins said the church does not use that word in billing matters. Cancelled members move to what the form calls a lapsed tier, where they keep their memories and lose their place in the queue. The form asks cancellers for a reason. Most write that it was too expensive, and the church thanks them for the feedback.\n\nKalnins said she had set her own reminder for the sixth day at noon. She has set a second for one o'clock, in case she ignores the first. Both, she noted, are on the old plan's slate, which cannot be cancelled.",
+    "scene": "A deacon in a grey tithe-robe leans over a seated old man in a crowded church pew, pointing at a large glowing slate strapped to his wrist, while rows of worshippers behind them stare anxiously at their own wrists.",
+    "dateline": {
+      "place": "Float",
+      "year": 3791,
+      "month": 12,
+      "day": 4,
+      "years_from_now": 1765
+    },
+    "domain": "religion",
+    "glossary": [
+      {
+        "term": "wrist slate",
+        "gloss": "a small screen worn on the wrist, used for reminders"
+      },
+      {
+        "term": "lapsed tier",
+        "gloss": "the church's billing term for what happens to members who cancel"
+      }
+    ],
+    "premise": "Floating Lagos-Meridian's congregation of the Church of the Free Trial Week announces that salvation is now available for seven days only, and thousands of faithful nervously set calendar reminders to cancel their eternal life before it auto-renews.",
+    "brief": null,
+    "image": "assets/img/2026-12-03.jpg"
+  },
+  "meta": {
+    "run_time": "2026-12-02T13:06:07.935650+00:00",
+    "timezone": "Australia/Sydney",
+    "tagline": "Dispatches from the future.",
+    "site_name": "The Aftertimes",
+    "base_url": "https://aftertimes.charlietrenorden.com",
+    "signup_form_url": "",
+    "edition": 129,
+    "locator_deep_max": 4000
+  },
+  "quality": {
+    "n_drafts": 4,
+    "write_failures": 0,
+    "scores": [
+      0.92,
+      1.0,
+      0.76,
+      0.76
+    ],
+    "violations": [
+      [
+        {
+          "rule": "length",
+          "detail": "265 words, wanted 170-215",
+          "severity": "minor"
+        }
+      ],
+      [],
+      [
+        {
+          "rule": "rhythm_short",
+          "detail": "only 1 sentences of six words or fewer, wanted at least 2",
+          "severity": "minor"
+        },
+        {
+          "rule": "length",
+          "detail": "242 words, wanted 170-215",
+          "severity": "minor"
+        },
+        {
+          "rule": "tricolon",
+          "detail": "three items in a comma list stand in for an escalation: 'the Lower Gantry at dusk, reads the figures, and'",
+          "severity": "minor"
+        }
+      ],
+      [
+        {
+          "rule": "headline_length",
+          "detail": "headline is 8 words, wanted 7 or fewer",
+          "severity": "minor"
+        },
+        {
+          "rule": "rhythm_short",
+          "detail": "only 1 sentences of six words or fewer, wanted at least 2",
+          "severity": "minor"
+        },
+        {
+          "rule": "length",
+          "detail": "247 words, wanted 170-215",
+          "severity": "minor"
+        }
+      ]
+    ],
+    "drafts": [
+      {
+        "headline": "Salvation Now Seven Days, Then Billing Begins",
+        "body": "Kerstin Kalnins, a deacon at the Church of the Free Trial Week, spent Friday walking the lower pews of the Float congregation helping people set reminders on their wrist slates. The church announced last week that salvation is now free for seven days. After that it renews at the standard tithe rate.\n\nAsked why the faithful were nervous, Kalnins said the reminders were the whole difficulty. A member who forgets to cancel on the sixth day is kept in eternal life for another year, and eternal life is not refundable after the first week.\n\nShe was asked how many members had set a reminder. \"Four thousand one hundred,\" she said. \"The rest are on the old plan, which cannot be cancelled, so we leave them alone.\"\n\nAsked what the old plan was, Kalnins said it was ordinary salvation, which the church stopped selling in the spring. Existing holders keep it. Most of them are over ninety.\n\nSome members have asked whether cancelling means they will die. Kalnins said the church does not use that word in billing matters. Cancelled members move to what the form calls a lapsed tier, where they keep their memories and lose their place in the queue.\n\nAsked about the queue, she said it was long. The forms ask cancellers to give a reason. Most write that it was too expensive, and the church thanks them for the feedback.\n\nKalnins said she had set her own reminder for the sixth day at noon. She has set a second one for the sixth day at one, in case she ignores the first.",
+        "premise": "Floating Lagos-Meridian's congregation of the Church of the Free Trial Week announces that salvation is now available for seven days only, and thousands of faithful nervously set calendar reminders to cancel their eternal life before it auto-renews.",
+        "score": 0.92,
+        "rejected": false
+      },
+      {
+        "headline": "Next Dry Weekend Available In 4210",
+        "body": "Ksenia Lomax, a ferry-deck accountant, booked her family's Last Dry Weekend on the portal on Monday and received a slot in the Feast of the Ark, 4210. She was pleased with it. The previous offer had been 4388.\n\nThe Cairo Barge-Exchange runs the booking through a portal staffed by priests. Each family reserves one dry afternoon, to be spent on the Raised Steps, where the water is held back by hand.\n\nAsked whether she minded that no one now living would attend, Lomax said the portal had confirmed her reference number. Asked who would use the slot, she said the reference number passes down. Her grandmother's number passed down too, and is currently at 2907.\n\nShe said the family had paid the deposit in grain-shares, which the Exchange holds against the day. Asked what happens to the shares in the meantime, she said they are held.\n\nAsked about the priest who answers complaints, Lomax said he replied within the week. He had written that the portal does not offer earlier dates, as earlier dates belong to other families. She said this seemed fair. She had since stopped checking.\n\nThe Exchange lists 11 million booked families. The Steps seat four hundred.",
+        "premise": "The Cairo Barge-Exchange holds the Ceremonial Booking of the Last Dry Weekend, a pilgrimage where families reserve a single sacred dry afternoon through a priest-run online portal, and the next available slot for a family of four is the Feast of the Ark in 4210.",
+        "score": 1.0,
+        "rejected": false
+      },
+      {
+        "headline": "Sunken Piazza Misses Quarter, Again",
+        "body": "Solveig Barzani, who has led the Stilts choir through the Quarterly Earnings Call for nineteen years, said this week that the drowned Piazza had met expectations, because nothing had moved.\n\nBarzani was asked how the choir knows when a result has been received. She said the choir stands on the Lower Gantry at dusk, reads the figures, and waits eleven minutes. Anything under eleven minutes is a rushed hearing.\n\nAsked what counts as a beat, she said a ripple, a bubble, or a gull landing near the bell tower. A miss is a ripple that arrives late. She said last winter's call was a miss, owing to a ferry.\n\nAsked who sets the targets, Barzani said the targets are the previous year's figures, read slower. Asked whether the Piazza had ever commented on the targets, she said it had not and that this was widely taken as agreement.\n\nShe was asked about the cost. Each call needs forty singers, a lit gantry and a day off for the pump crews, who must stop pumping so the water is still. Barzani said the pump crews are paid in full for the silence. Asked whether the stilled pumps had flooded the lower market, she said they had, to the ankle, and that traders now price the call into the week.\n\nBarzani said the next call is in ninety days. Asked what the choir will read, she said the same sheet, with the date changed.",
+        "premise": "Residents of raised Venetia-on-Stilts begin an annual 'Quarterly Earnings Call' to the drowned old city below, in which a choir reads out results to the sunken Piazza and then waits, in reverent silence, for any sign of a beat or a miss.",
+        "score": 0.76,
+        "rejected": false
+      },
+      {
+        "headline": "Sea Declines To Rise; Bankers Climb Each Other",
+        "body": "Gwilym Castellanos, a Tide-Banker of the fourth rank, stood on three colleagues' shoulders in the Haven Basin at dawn on Sunday to raise the harbour's declared height. The sea had not risen. The Guild's annual Blessing of the Interest Rate needs it to.\n\nCastellanos, who was on the bottom of nothing and the top of everything, answered questions afterwards in a dry gown.\n\nAsked why the priest did not simply declare the yield as usual, he said the priest had waded in at the proper hour and found the water at the same level as the day before. The Blessing, he said, is a measurement. Nobody had wished to bless a flat number.\n\nAsked whether the human tower counted as the sea, he said the Guild's rules count anything standing in the harbour at dawn. He said the rules were old and had never been tested by a still tide.\n\nAsked what rate was declared, he said four rungs above last year, which was the height of the tower. The shortest congregant, standing at the base, was measured from the knee.\n\nAsked about the mortgages of the floating district, which are tied to the declared yield, he said they now rise with the tallest member of the congregation. Several households have asked to be refinanced at the height of a child.\n\nAsked who would climb next year if the water stayed down, he said the Guild had already sent for the tall families of the eastern pontoons.",
+        "premise": "In the floating city of Amsterdrift, 3791, the Guild of Tide-Bankers holds its annual Blessing of the Interest Rate, in which a priest wades into the harbour at dawn and the sea's own height is formally declared 'yield', and this year the water refused to rise, so congregants are doing it by standing on each other's shoulders.",
+        "score": 0.76,
+        "rejected": false
+      }
+    ],
+    "all_rejected": false,
+    "judge_reason": "It skewers free-trial subscription traps with quotable deadpan (the unrefundable eternal life, the uncancellable old plan) and a kicker that lands on the second backup reminder.",
+    "judge_pick": 0,
+    "judge_score": 7.0,
+    "contest_variants": [
+      "challenger",
+      "champion",
+      "champion",
+      "challenger"
+    ],
+    "panel": {
+      "voted": [
+        "morris",
+        "iannucci",
+        "handey"
+      ],
+      "points": [
+        6.0,
+        7.0,
+        2.0,
+        3.0
+      ],
+      "rankings": [
+        [
+          0,
+          2,
+          1,
+          3
+        ],
+        [
+          1,
+          3,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          3,
+          2
+        ]
+      ]
+    },
+    "chosen_index": 0,
+    "revision_accepted": true,
+    "score_before": 0.92,
+    "score_after": 0.92,
+    "critique": "Body ran 265 words against a 170-215 target, and the headline only describes the premise instead of landing a joke. The ending restates the reminder gag rather than flipping it, and the quotes need clear sourcing.",
+    "prose": {
+      "words": 255,
+      "sentences": 19,
+      "mean_sentence": 13.4,
+      "longest": 30,
+      "short_sentences": 2,
+      "machine_phrases": [],
+      "rare_words": 7,
+      "rare_rate": 2.7
+    },
+    "picture": {
+      "variants": [
+        "champion",
+        "challenger"
+      ],
+      "mush": [
+        36.8,
+        33.0
+      ],
+      "pick": 1,
+      "decided_by": "judge",
+      "reason": "Picture 1 has the deacon pointing at a standing young man's feet, with no seated old man being addressed and no slate on any wrist, so the scene doesn't match the headline's story.",
+      "winner_faults": "The object is a blank flat card rather than a glowing slate strapped to a wrist, the deacon's robe is cream rather than grey, and figures are cut off at the right and bottom edges."
+    },
+    "tune": {
+      "variant": null,
+      "result": null,
+      "challenger_record": {}
+    },
+    "draw_tune": {
+      "result": "win",
+      "challenger_record": {
+        "2026-11-27": "win",
+        "2026-11-28": "win",
+        "2026-11-29": "loss",
+        "2026-11-30": "win",
+        "2026-12-01": "win",
+        "2026-12-02": "loss",
+        "2026-12-03": "win"
+      }
+    }
+  }
+}

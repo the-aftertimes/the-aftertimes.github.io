@@ -1351,5 +1351,16 @@
     "place_kind": "asteroid",
     "engine": "category",
     "technique": "stated_rule_reductio"
+  },
+  {
+    "run_date": "2026-12-03",
+    "year": 3791,
+    "era_bucket": 35,
+    "domain": "money and finance",
+    "headline": "Heaven Free For Week, Then Auto-Renews",
+    "style": "interview",
+    "place_kind": "drowned",
+    "engine": "ritual",
+    "technique": "answers_the_question"
   }
 ]
