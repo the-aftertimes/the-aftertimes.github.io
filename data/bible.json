@@ -497,6 +497,18 @@
       "gloss": "the church's billing term for what happens to members who cancel",
       "kind": "term",
       "first_seen": "2026-12-03"
+    },
+    {
+      "term": "Red",
+      "gloss": "the top urgency level at intake, meaning treat immediately",
+      "kind": "term",
+      "first_seen": "2026-12-04"
+    },
+    {
+      "term": "Amber",
+      "gloss": "the middle urgency level, meaning wait your turn",
+      "kind": "term",
+      "first_seen": "2026-12-04"
     }
   ]
 }

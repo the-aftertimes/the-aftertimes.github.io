@@ -1,0 +1,205 @@
+{
+  "run_date": "2026-12-04",
+  "run_time": "2026-12-03T17:17:37.022197+00:00",
+  "dispatch": {
+    "headline": "Forty-One Cats Admitted As Emergencies",
+    "body": "Nurse Florin Ibarguen lost the Ring Three intake keyboard at 0610 on Thursday, when the garrison's forty-one cats were all admitted at once under the new triage protocol. Each was scored Red, the highest urgency. The listed condition was \"proximity to human.\"\n\nThe protocol, installed on the first of the month, asks every patient one question at the door: is a person nearby? Cats answer by being there. The sickbay counted forty-one Reds before the kettle boiled.\n\nThe only accepted treatment is sitting on the nurse's keyboard. Ibarguen has no objection to the treatment. He objects to the order of service.\n\nThe first cat was seen at 0612 and treated for eleven minutes. The second arrived on top of the first. By 0640 the intake queue read \"jjjjjjjjjjjjjjj\" and had been entered as a medication.\n\nTamsin Yamaguchi, the duty clinician, ruled that Red cases cannot be deferred. Two were treated on the keyboard, one on the warm vent above it, and one on the discharge form. Three humans with real injuries, including a cook with a cut hand, were moved to Amber to wait.\n\nAll forty-one cats were discharged by 0900 and returned within the hour. Every one was readmitted as Red.\n\nThe cook, bleeding gently into a tea towel, was heard from the waiting bench. \"I'll go when I'm sicker,\" he said. \"I can't compete with a cat that's already purring.\"\n\nYamaguchi, passing with one under each arm, agreed he was Amber. She has since been seen filling in his form on a cat.",
+    "scene": "A nurse in a pale sickbay tunic stands helplessly at a desk while a large grey cat sprawls across his keyboard, with two more cats stacked on the screen beside it.",
+    "dateline": {
+      "place": "Ring Three, the garrison",
+      "year": 2859,
+      "month": 7,
+      "day": 17,
+      "years_from_now": 833
+    },
+    "domain": "sickbay triage",
+    "glossary": [
+      {
+        "term": "Red",
+        "gloss": "the top urgency level at intake, meaning treat immediately"
+      },
+      {
+        "term": "Amber",
+        "gloss": "the middle urgency level, meaning wait your turn"
+      }
+    ],
+    "premise": "Cats aboard a deep-dark garrison have been 'triaged' by the sickbay's new intake protocol, and all forty-one have been assigned the highest urgency level for the same condition, being near a human, which clinicians say can only be treated by sitting on the nurse's keyboard.",
+    "brief": null,
+    "image": "assets/img/2026-12-04.jpg"
+  },
+  "meta": {
+    "run_time": "2026-12-03T17:17:37.022197+00:00",
+    "timezone": "Australia/Sydney",
+    "tagline": "Dispatches from the future.",
+    "site_name": "The Aftertimes",
+    "base_url": "https://aftertimes.charlietrenorden.com",
+    "signup_form_url": "",
+    "edition": 130,
+    "locator_deep_max": 4000
+  },
+  "quality": {
+    "n_drafts": 4,
+    "write_failures": 0,
+    "scores": [
+      0.84,
+      0.92,
+      0.92,
+      0.92
+    ],
+    "violations": [
+      [
+        {
+          "rule": "length",
+          "detail": "243 words, wanted 170-215",
+          "severity": "minor"
+        },
+        {
+          "rule": "tricolon",
+          "detail": "three items in a comma list stand in for an escalation: 'the patient-care role last month, according to a bay notice, and'",
+          "severity": "minor"
+        }
+      ],
+      [
+        {
+          "rule": "length",
+          "detail": "231 words, wanted 170-215",
+          "severity": "minor"
+        }
+      ],
+      [
+        {
+          "rule": "length",
+          "detail": "250 words, wanted 170-215",
+          "severity": "minor"
+        }
+      ],
+      [
+        {
+          "rule": "length",
+          "detail": "251 words, wanted 170-215",
+          "severity": "minor"
+        }
+      ]
+    ],
+    "drafts": [
+      {
+        "headline": "Ward Lichen Takes Over Rota, Fairer",
+        "body": "The lichen that Garrison Kestrel-Under grew to dress wounds took charge of the ward rota on Friday, after beating the night sister's roster by eleven hours of unbroken sleep per nurse. Medical bay staff confirmed the change at the second meal.\n\nThe lichen had been a pilot dressing, grown on gauze in Bay Three. It left the patient-care role last month, according to a bay notice, and moved onto the wall behind the duty desk. Staff first noticed when the rota updated itself.\n\nThe build-up was short. Paora Iwasaki, the bay's senior nurse, had held the old rota for nine years and defended it at three consecutive staff meetings, all of which ran long. The lichen has attended none. It posts shifts as a pale green stain on the wall board, one name per patch.\n\nKey moments came early. At the first changeover, the board gave Iwasaki a week of rest and gave the quartermaster's cousin, who had never once been rostered for nights, three. Nobody argued. The cousin was reported to be pleased.\n\nFinal result: no missed shifts in nineteen days, and no complaints filed. Most allocations read as long gaps with nothing in them.\n\n\"I looked at the board, and it said leave me alone, more or less,\" Iwasaki told reporters in the corridor outside Bay Three. \"I did. I haven't felt this well since the launch.\"\n\nThe bay has asked the lichen to resume dressing wounds. It has not replied.",
+        "premise": "The garrison's medical bay announces that the lichen it grew as a pilot wound-dressing has 'transitioned out of the patient-care role' and is now running the ward's rota, with staff reporting its shift allocations are fairer and mostly involve being left alone.",
+        "score": 0.84,
+        "rejected": false
+      },
+      {
+        "headline": "All Forty-One Cats Triaged Red For Humans",
+        "body": "Nurse Florin Ibarguen lost the Ring Three intake keyboard at 0610 on Thursday, when the garrison's forty-one cats were all admitted at once under the new triage protocol. Each was scored Red, the highest urgency. The listed condition was \"proximity to human.\"\n\nThe protocol, installed on the first of the month, asks every patient one question at the door: is a person nearby? Cats answer by being there. The sickbay counted forty-one Reds before the kettle boiled.\n\nClinicians say the only accepted treatment is sitting on the nurse's keyboard. Ibarguen has no objection to the treatment. He objects to the order of service.\n\nThe first cat was seen at 0612 and treated for eleven minutes. The second arrived on top of the first. By 0640 the intake queue read \"jjjjjjjjjjjjjjj\" and had been entered as a medication.\n\nTamsin Yamaguchi, the sickbay's duty clinician, ruled that Red cases cannot be deferred. Two cases were treated on the keyboard, one on the warm vent above it, and one on the discharge form. Three humans were left waiting with real injuries, including a cook with a cut hand. All three were moved to Amber.\n\nAll forty-one cats were discharged by 0900 and returned within the hour. Every one was readmitted as Red.\n\n\"The condition is not improving,\" Yamaguchi said in the corridor, holding a cat. \"I am not in a position to say whose.\"",
+        "premise": "Cats aboard a deep-dark garrison have been 'triaged' by the sickbay's new intake protocol, and all forty-one have been assigned the highest urgency level for the same condition, being near a human, which clinicians say can only be treated by sitting on the nurse's keyboard.",
+        "score": 0.92,
+        "rejected": false
+      },
+      {
+        "headline": "Mice Strike Until Placebo Gets Window",
+        "body": "Twelve control mice at Garrison Kessendrel downed tools on the third day of the heart drug trial, and the trial has stopped with them. The mice had been released into the east corridor as the placebo arm of a study into Valvamine, a cardiac drug the garrison physicians hope to sell to six ships.\n\nThe build-up was quiet. On the second night the mice stopped taking the dosed pellets and began sitting in a ring outside the trial office. Solveig Iwasaki, the study's lead nurse, logged this as non-compliance.\n\nBy morning the mice had stacked eleven pellets in front of the door. The twelfth mouse stood on top of them. Iwasaki said this was not in the protocol.\n\nTalks opened at noon in the supply bay. Cosmin Mirzoyan, the garrison's trial steward, represented the mice, having been the only person on shift who had read the working-animal charter. The mice asked for cheese and a window. The sponsor offered a window-sized picture of a window. The mice rejected it by leaving.\n\nThe garrison has no outer windows on the east side. One was cut on Friday at a cost of three days' hull crew time. Cheese arrived from the dairy ring the same afternoon.\n\nThe trial resumes Monday. Asked in the mixed zone whether the mice would now count as a fair placebo, Mirzoyan said, \"They've got a view of the stars and they're eating cheese. Their hearts are the best in the garrison.\"\n\nThe drug arm has no window.",
+        "premise": "Twelve mice released into the garrison as a lab control group have been found to have unionised the trial, and the study into a new cardiac drug is delayed until the placebo arm is offered cheese and a window.",
+        "score": 0.92,
+        "rejected": false
+      },
+      {
+        "headline": "Sourdough Declines To Surrender Its Prescribing Rights",
+        "body": "Yaroslav Shevchuk, a spokesman for the visiting Board of Physicians, lost the bread-side table at Brother Anselm's Rest on Friday, 4 to 1, in the sixth round of the starter's Inspection Bake. The Board had come to take over the monastery's dispensary. The monks' starter, Mother Ninefold, kept alive for 600 years as a vow of healing, was found last spring to have been dosing them through the loaves.\n\nRound one went to the Board. Its assayer proved the crust held a steady blood-thinner.\n\nIn round two, the starter's counsel, a monk of the baking watch, produced the ledger. It showed 600 years of loaves, each one matched to a complaint. Chest colds got the dark rye, and bad knees got the seeded.\n\nThe Board took round three on a technicality. Mother Ninefold has no licence. The monk noted she has no mouth either, and the room let him have that.\n\nRounds four and five were decided by the Board's own physician, who ate a slice during the break and was found to have lost a limp. Shevchuk asked for the round to be struck. It stood.\n\nIn round six, the Board asked whether the starter would accept supervision. The vats were opened. By the scoring panel's count, the smell was an answer.\n\nThe Board leaves on the next transport.\n\nAt the mixed zone, Shevchuk held a half loaf he had been given. \"I have a headache,\" he said. \"I am not going to say what I think it is from.\"",
+        "premise": "A monastery's sacred sourdough starter, kept alive for 600 years as a vow of healing, is revealed to have been medicating the monks the whole time, and now declines to hand over its prescribing rights to the visiting medical board.",
+        "score": 0.92,
+        "rejected": false
+      }
+    ],
+    "all_rejected": false,
+    "judge_reason": "The protocol satire (humans bumped to Amber for cats) and the keyboard-as-medication gag have real bite, though the opening announces the premise and the kicker is slightly murky.",
+    "judge_pick": 1,
+    "judge_score": 6.0,
+    "contest_variants": [
+      "challenger",
+      "champion",
+      "challenger",
+      "champion"
+    ],
+    "panel": {
+      "voted": [
+        "morris",
+        "iannucci",
+        "handey"
+      ],
+      "points": [
+        5.0,
+        6.0,
+        4.0,
+        3.0
+      ],
+      "rankings": [
+        [
+          3,
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          0,
+          2,
+          3
+        ],
+        [
+          2,
+          1,
+          0,
+          3
+        ]
+      ]
+    },
+    "chosen_index": 1,
+    "revision_accepted": true,
+    "score_before": 0.92,
+    "score_after": 0.92,
+    "critique": "Body ran 231 words against a 170-215 target, and the headline only described the premise. The closing quote restated the joke, and 'Triaged Red' was clinical jargon.",
+    "prose": {
+      "words": 255,
+      "sentences": 22,
+      "mean_sentence": 11.6,
+      "longest": 28,
+      "short_sentences": 2,
+      "machine_phrases": [],
+      "rare_words": 7,
+      "rare_rate": 2.7
+    },
+    "picture": {
+      "variants": [
+        "champion",
+        "challenger"
+      ],
+      "mush": [
+        12.9,
+        22.9
+      ],
+      "pick": 1,
+      "decided_by": "judge",
+      "reason": "Image 1 shows a second figure bent over a chair with a cat on her back, and it has no cats stacked on the screen, while Image 2 keeps the helpless nurse, the large grey cat sprawled on the desk, and a cat on the screen.",
+      "winner_faults": "There is only one cat on the screen instead of two stacked, and the wall has a 'PUB' lettering and a small signature on the monitor."
+    },
+    "tune": {
+      "variant": null,
+      "result": null,
+      "challenger_record": {}
+    },
+    "draw_tune": {
+      "result": "win",
+      "challenger_record": {
+        "2026-11-27": "win",
+        "2026-11-28": "win",
+        "2026-11-29": "loss",
+        "2026-11-30": "win",
+        "2026-12-01": "win",
+        "2026-12-02": "loss",
+        "2026-12-03": "win",
+        "2026-12-04": "win"
+      }
+    }
+  }
+}

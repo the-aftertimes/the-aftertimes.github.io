@@ -1362,5 +1362,16 @@
     "place_kind": "drowned",
     "engine": "ritual",
     "technique": "answers_the_question"
+  },
+  {
+    "run_date": "2026-12-04",
+    "year": 2859,
+    "era_bucket": 16,
+    "domain": "medicine",
+    "headline": "Forty-One Cats Admitted As Emergencies",
+    "style": "sport",
+    "place_kind": "deepspace",
+    "engine": "nature",
+    "technique": "local_granularity"
   }
 ]
