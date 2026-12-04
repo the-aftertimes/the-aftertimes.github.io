@@ -1,0 +1,207 @@
+{
+  "run_date": "2026-12-05",
+  "run_time": "2026-12-04T18:01:21.554936+00:00",
+  "dispatch": {
+    "headline": "Monsoon Arrives, Gets Standing Ovation",
+    "body": "Forty technicians in green sashes walked one raindrop the length of the Orchard Deck on Thursday, and nine thousand people applauded it. The drop is this year's monsoon.\n\nEamon Mazur, a weather-office analyst, presented the finding to the deck's growers' hall. The office has scheduled a monsoon each April for 214 years, and its output has fallen in every decade since the last wet-wall was shut to save water for the lower farms.\n\n\"The monsoon was once eleven days,\" Mazur told the hall. \"Then three days. Then an afternoon. This April's measured 0.05 millilitres. We had a larger sample in the lab, but it was not ceremonial.\"\n\nThe drop was carried in a glass cup on a pole and released over a tray of seedlings at the east gate. Eleven seedlings were reported wet.\n\nSpectators called it a good turnout. One grower said it still counts. The hall voted to keep the date.\n\nMazur said the office's budget has not changed, though the forty technicians use more water in drinking and washing than the monsoon does. Asked about next April, he said the office is drafting a plan for the drop's route, sashes and a second cup.\n\nThe office has not said what it will do when the tank holds no drop. Staff said the cup is already catalogued as a monsoon, so the rain will simply be kept somewhere else.",
+    "scene": "A technician in a green sash holds a long pole topped with a large glass cup above a tray of seedlings, while two more sashed technicians stand behind him and a polite crowd claps in an orchard corridor lit by hanging lamps.",
+    "dateline": {
+      "place": "Orchard Deck",
+      "year": 2817,
+      "month": 1,
+      "day": 27,
+      "years_from_now": 791
+    },
+    "domain": "weather office and farming deck",
+    "glossary": [
+      {
+        "term": "wet-wall",
+        "gloss": "a wall of falling water that once made the deck's monsoon"
+      }
+    ],
+    "premise": "2817, aboard the migrant fleet Patient Hearth: the Orchard Deck's weather office confirms that the monsoon it schedules each April is now a single, ceremonial raindrop, delivered by a procession of forty technicians to a crowd of nine thousand, who say it 'still counts' and applaud politely.",
+    "brief": null,
+    "image": "assets/img/2026-12-05.jpg"
+  },
+  "meta": {
+    "run_time": "2026-12-04T18:01:21.554936+00:00",
+    "timezone": "Australia/Sydney",
+    "tagline": "Dispatches from the future.",
+    "site_name": "The Aftertimes",
+    "base_url": "https://aftertimes.charlietrenorden.com",
+    "signup_form_url": "",
+    "edition": 131,
+    "locator_deep_max": 4000
+  },
+  "quality": {
+    "n_drafts": 4,
+    "write_failures": 0,
+    "scores": [
+      0.84,
+      0.92,
+      0.92,
+      0.84
+    ],
+    "violations": [
+      [
+        {
+          "rule": "rhythm_mean",
+          "detail": "mean sentence is 10.2 words, wanted 11-20",
+          "severity": "minor"
+        },
+        {
+          "rule": "length",
+          "detail": "224 words, wanted 170-215",
+          "severity": "minor"
+        }
+      ],
+      [
+        {
+          "rule": "length",
+          "detail": "218 words, wanted 170-215",
+          "severity": "minor"
+        }
+      ],
+      [
+        {
+          "rule": "length",
+          "detail": "233 words, wanted 170-215",
+          "severity": "minor"
+        }
+      ],
+      [
+        {
+          "rule": "rhythm_mean",
+          "detail": "mean sentence is 10.8 words, wanted 11-20",
+          "severity": "minor"
+        },
+        {
+          "rule": "length",
+          "detail": "238 words, wanted 170-215",
+          "severity": "minor"
+        }
+      ]
+    ],
+    "drafts": [
+      {
+        "headline": "Monsoon Now One Drop, Staff Confirm",
+        "body": "Forty technicians in green sashes walked one raindrop the length of the Orchard Deck on Thursday, and nine thousand people applauded it. The drop is this year's monsoon.\n\nEamon Mazur, a weather-office analyst, presented the finding to the deck's growers' hall. The office has scheduled a monsoon each April for 214 years. Its output has fallen in every decade since the last wet-wall was shut down to save water for the lower farms.\n\n\"The monsoon was once eleven days,\" Mazur said. \"Then three days. Then an afternoon. We measured this April's at 0.05 millilitres. We had a larger sample in the lab, but it was not ceremonial.\"\n\nThe drop was carried in a glass cup on a pole. It was released over a tray of seedlings at the east gate. Eleven seedlings were reported wet.\n\nSpectators called it a good turnout. One grower said it still counts. The hall voted to keep the date.\n\nMazur said the office's budget has not changed. Forty technicians cost the deck more than the water does. Asked about next April, he said the office is drafting a plan for the drop's journey, route and sashes.\n\nThe office has not published what it will do when the tank holds no drop. The cup is already catalogued as a monsoon. Staff said that, on paper, it would still be raining.",
+        "premise": "2817, aboard the migrant fleet Patient Hearth: the Orchard Deck's weather office confirms that the monsoon it schedules each April is now a single, ceremonial raindrop, delivered by a procession of forty technicians to a crowd of nine thousand, who say it 'still counts' and applaud politely.",
+        "score": 0.84,
+        "rejected": false
+      },
+      {
+        "headline": "Humidity In Spine B Is Mostly Sighing",
+        "body": "Saule Nieminen, lead air scientist for the Spine B watch office, spent eleven months tracing a damp front that arrives each night at the ninth bell. It is the sighing of 14,000 night-shift workers. The finding was confirmed this week against three years of breath counts taken at the shift-change gates.\n\nThe workers exhale roughly forty litres of wet air each, in one long sound, at the point where the loading rails go quiet. Nieminen said the district's vents move it upward in a slow grey sheet. \"It is not a leak and it is not a fault,\" she said. \"It is people who would rather be somewhere else.\"\n\nThe watch office recommends no action. The fern terraces on decks six to nine have grown thick since the district was first settled, and the readings show they take their water from the ninth-bell front. In the two weeks of the 2809 strike, when the shift sat down in silence, the fronds browned at the tips.\n\nNieminen was asked whether the district could improve working hours. She said that was outside her office. Her team did measure one further figure. On nights when the rail pay is late, the ferns put out new growth within four days.\n\nThe watch office has not published that figure. It has been filed.",
+        "premise": "2817, Cargo Spine B of the freighter Dull Reliable: scientists confirm the district's 'humidity' is largely the collective sighing of 14,000 night-shift workers, and recommend nothing be done, since the sighing has kept the ferns alive.",
+        "score": 0.92,
+        "rejected": false
+      },
+      {
+        "headline": "Draft Named Cold Front, Given Council Seat",
+        "body": "Jarrah Shevchuk, lead weather-keeper for Ring Four, stood beside a four-metre foam mascot on Friday and announced that the district has a cold front. It is the first recorded on the freighter Long Odds in its 611 years of transit.\n\nThe finding was an accident. Shevchuk's team of nine spent three years hunting the cause of what residents called the persistent draft. They checked 1,840 seals, 212 vent shafts and every hatch on the spinward side. They found nothing broken. They did find a boundary, about eleven metres thick, where cold air from the dormant farm decks meets warm air from the engine wall and declines to mix.\n\nBefore the finding was announced, the draft had been named Old Wendel, drawn as a mascot with a scarf, and given a non-voting seat on the residents' council. The seat stays. Old Wendel's chair is kept by a clerk, who sets a blanket on it at the start of each sitting.\n\n\"It moves about four metres a month toward the sleeping quarters,\" Shevchuk said. \"Fronts do not occur in a sealed ring without a large difference in heat between two places. We have one. We would like to know who made the difference.\"\n\nThe farm decks were shut down in the year 2790. The records show they were meant to be shut for a decade.\n\nThe council has asked that the mascot not be retired.",
+        "premise": "2817, Ring Four of the freighter Long Odds: meteorologists announce the district has developed a genuine cold front, which they discovered only after a team spent three years trying to find the cause of a 'persistent draft' and instead gave it a name, a mascot and a seat on the residents' council.",
+        "score": 0.92,
+        "rejected": false
+      },
+      {
+        "headline": "Sky Forecasts Rain It Cannot Make",
+        "body": "Ashkan Castellanos has counted 2,190,000 forecasts of rain from the Hollin Reach sky, and he can find no pipe, tank or nozzle that could have delivered any of it. Castellanos, a ceiling surveyor with the ship's Weather Office, finished his six-year audit last week.\n\n\"The sky was built to be blue, warm and slightly breezy at the evening change,\" he said. \"Somebody added the rain chance in the first century. Nobody can say who. The code is not hidden. It is just there, beside the breeze.\"\n\nThe forecast has called a thirty percent chance on most days. Nothing has ever fallen. Residents carry folding canopies anyway, and the district sells about four hundred a month.\n\nA canopy mender on Lamp Street, asked why, said the thirty percent \"feels earned.\" She said she had been dry for sixty-one years and saw no reason to stop.\n\nCastellanos checked the other districts. Eleven forecast storms. Two forecast frost, and both are heated.\n\nHe also checked the forecast's record. Across six centuries, it has never once said zero. Emeka Wojcik, who runs the Weather Office, said a zero would need a new approval, and the form for it was lost in the second century.\n\nThe survey found the sky has also been logging every day it did not rain, as a miss. The total stands at 219,000 misses. The sky has been counting them toward something. The audit does not say what.",
+        "premise": "2817, aboard the migrant fleet Ark of Gentle Weather: researchers report the district's artificial sky has been issuing 'chance of rain' forecasts for six centuries with no rain mechanism installed, and residents carry umbrellas anyway, explaining that the 30 percent 'feels earned.'",
+        "score": 0.84,
+        "rejected": false
+      }
+    ],
+    "all_rejected": false,
+    "judge_reason": "Its institutional satire (a ritual kept on paper after the substance is gone, with a budget that never changes) lands sharply, and the 'on paper, it would still be raining' kicker works, though the opening already states the whole joke.",
+    "judge_pick": 0,
+    "judge_score": 6.0,
+    "contest_variants": [
+      "challenger",
+      "champion",
+      "champion",
+      "challenger"
+    ],
+    "panel": {
+      "voted": [
+        "morris",
+        "iannucci",
+        "handey"
+      ],
+      "points": [
+        4.0,
+        4.0,
+        6.0,
+        4.0
+      ],
+      "rankings": [
+        [
+          1,
+          3,
+          0,
+          2
+        ],
+        [
+          2,
+          0,
+          1,
+          3
+        ],
+        [
+          2,
+          3,
+          0,
+          1
+        ]
+      ]
+    },
+    "chosen_index": 0,
+    "revision_accepted": true,
+    "score_before": 0.84,
+    "score_after": 0.92,
+    "critique": "Sentences run too short (10.2 words average) and the body is 224 words, over the 215 limit. The headline describes the premise instead of landing a joke, and the ending restates rather than twists.",
+    "prose": {
+      "words": 231,
+      "sentences": 18,
+      "mean_sentence": 12.8,
+      "longest": 32,
+      "short_sentences": 7,
+      "machine_phrases": [],
+      "rare_words": 5,
+      "rare_rate": 2.2
+    },
+    "picture": {
+      "variants": [
+        "champion",
+        "challenger"
+      ],
+      "mush": [
+        25.8,
+        19.4
+      ],
+      "pick": 0,
+      "decided_by": "judge",
+      "reason": "The second engraving has garbled lettering ('ASONT') on the seedling tray, which the brief rules out, and its sashed crowd and cup-topped pole are otherwise similar to the first.",
+      "winner_faults": "The sashes read as dark rather than green, the two technicians behind the main figure are not clearly shown with sashes, and figures are cut off at the left, right, and bottom edges."
+    },
+    "tune": {
+      "variant": null,
+      "result": null,
+      "challenger_record": {}
+    },
+    "draw_tune": {
+      "result": "loss",
+      "challenger_record": {
+        "2026-11-27": "win",
+        "2026-11-28": "win",
+        "2026-11-29": "loss",
+        "2026-11-30": "win",
+        "2026-12-01": "win",
+        "2026-12-02": "loss",
+        "2026-12-03": "win",
+        "2026-12-04": "win",
+        "2026-12-05": "loss"
+      }
+    }
+  }
+}

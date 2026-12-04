@@ -509,6 +509,12 @@
       "gloss": "the middle urgency level, meaning wait your turn",
       "kind": "term",
       "first_seen": "2026-12-04"
+    },
+    {
+      "term": "wet-wall",
+      "gloss": "a wall of falling water that once made the deck's monsoon",
+      "kind": "term",
+      "first_seen": "2026-12-05"
     }
   ]
 }
